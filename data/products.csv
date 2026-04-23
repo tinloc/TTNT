@@ -1,0 +1,51 @@
+image_path,product_name,category,price,stock
+data/images/Phone/Phone_000.jpg,Điện thoại #1,Điện thoại,47126700,61
+data/images/Phone/Phone_001.jpg,Điện thoại #2,Điện thoại,38847278,99
+data/images/Phone/Phone_002.jpg,Điện thoại #3,Điện thoại,15717991,85
+data/images/Phone/Phone_003.jpg,Điện thoại #4,Điện thoại,5835113,62
+data/images/Phone/Phone_004.jpg,Điện thoại #5,Điện thoại,15117392,6
+data/images/Phone/Phone_005.jpg,Điện thoại #6,Điện thoại,47003454,68
+data/images/Phone/Phone_006.jpg,Điện thoại #7,Điện thoại,20615219,2
+data/images/Phone/Phone_007.jpg,Điện thoại #8,Điện thoại,17026334,15
+data/images/Phone/Phone_008.jpg,Điện thoại #9,Điện thoại,21866936,79
+data/images/Phone/Phone_009.jpg,Điện thoại #10,Điện thoại,45748690,39
+data/images/Laptop/Laptop_000.jpg,Laptop #1,Laptop,23005192,90
+data/images/Laptop/Laptop_001.jpg,Laptop #2,Laptop,11795336,52
+data/images/Laptop/Laptop_002.jpg,Laptop #3,Laptop,26389979,48
+data/images/Laptop/Laptop_003.jpg,Laptop #4,Laptop,46920863,99
+data/images/Laptop/Laptop_004.jpg,Laptop #5,Laptop,4900853,33
+data/images/Laptop/Laptop_005.jpg,Laptop #6,Laptop,19238580,66
+data/images/Laptop/Laptop_006.jpg,Laptop #7,Laptop,29786691,96
+data/images/Laptop/Laptop_007.jpg,Laptop #8,Laptop,32910547,21
+data/images/Laptop/Laptop_008.jpg,Laptop #9,Laptop,31383965,38
+data/images/Laptop/Laptop_009.jpg,Laptop #10,Laptop,20187221,0
+data/images/Tablet/Tablet_000.jpg,Tablet #1,Tablet,36229171,37
+data/images/Tablet/Tablet_001.jpg,Tablet #2,Tablet,48912946,74
+data/images/Tablet/Tablet_002.jpg,Tablet #3,Tablet,35560728,48
+data/images/Tablet/Tablet_003.jpg,Tablet #4,Tablet,30220854,50
+data/images/Tablet/Tablet_004.jpg,Tablet #5,Tablet,4683121,89
+data/images/Tablet/Tablet_005.jpg,Tablet #6,Tablet,30006122,38
+data/images/Tablet/Tablet_006.jpg,Tablet #7,Tablet,4232502,41
+data/images/Tablet/Tablet_007.jpg,Tablet #8,Tablet,48216704,77
+data/images/Tablet/Tablet_008.jpg,Tablet #9,Tablet,30855001,43
+data/images/Tablet/Tablet_009.jpg,Tablet #10,Tablet,31995829,26
+data/images/Headphone/Headphone_000.jpg,Headphone #1,Headphone,12002981,10
+data/images/Headphone/Headphone_001.jpg,Headphone #2,Headphone,17089300,5
+data/images/Headphone/Headphone_002.jpg,Headphone #3,Headphone,10339240,88
+data/images/Headphone/Headphone_003.jpg,Headphone #4,Headphone,44249389,80
+data/images/Headphone/Headphone_004.jpg,Headphone #5,Headphone,45011807,59
+data/images/Headphone/Headphone_005.jpg,Headphone #6,Headphone,30525168,13
+data/images/Headphone/Headphone_006.jpg,Headphone #7,Headphone,6648250,92
+data/images/Headphone/Headphone_007.jpg,Headphone #8,Headphone,8375758,75
+data/images/Headphone/Headphone_008.jpg,Headphone #9,Headphone,30304542,22
+data/images/Headphone/Headphone_009.jpg,Headphone #10,Headphone,33039430,54
+data/images/Camera/Camera_000.jpg,Camera #1,Camera,12557963,70
+data/images/Camera/Camera_001.jpg,Camera #2,Camera,26311865,97
+data/images/Camera/Camera_002.jpg,Camera #3,Camera,11895678,81
+data/images/Camera/Camera_003.jpg,Camera #4,Camera,16748272,12
+data/images/Camera/Camera_004.jpg,Camera #5,Camera,22599490,76
+data/images/Camera/Camera_005.jpg,Camera #6,Camera,28822506,14
+data/images/Camera/Camera_006.jpg,Camera #7,Camera,23060524,21
+data/images/Camera/Camera_007.jpg,Camera #8,Camera,15672636,8
+data/images/Camera/Camera_008.jpg,Camera #9,Camera,20400516,75
+data/images/Camera/Camera_009.jpg,Camera #10,Camera,6869354,22
